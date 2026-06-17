@@ -88,7 +88,7 @@ public class Main {
 				
 				Curso curso = app.buscar(codigo);
 				
-				if(curso == null) {
+				if((curso == app.raiz && codigo != app.raiz.getCodigo())) {
 					System.out.print("\n".repeat(40));
 					System.out.println("\n=========================================");
 					System.out.println("  CURSO NÃO ENCONTRADO!!  ");

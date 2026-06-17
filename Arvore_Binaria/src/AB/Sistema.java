@@ -31,8 +31,8 @@ public class Sistema{
 		Curso atual = this.raiz;
 		
 		while(atual != null && atual.getCodigo() != codigo) {
-			if(atual.getEsquerdo() == null && atual.getDireito() == null) {
-				return null;
+			if(atual.getCodigo() != codigo && atual.getEsquerdo() == null && atual.getDireito() == null) {
+				return raiz;
 			}
 			
 			if(codigo < atual.getCodigo()) {
